@@ -1,30 +1,24 @@
-# Week 2 Weekly Assessment – Task 1
+# Task 1 – Machine Learning Concepts
 
-## Project: Bank Loan Default Prediction
+## 1. Supervised vs Unsupervised Learning
 
-### 1. Dataset
-- Dataset: Loan Prediction Dataset
-- Target variable: Loan_Status
-- Y = Loan Approved
-- N = Loan Rejected
+| Problem | Learning Type | Explanation |
+|---|---|---|
+| Spam Detection | Supervised | Uses labelled emails (Spam / Not Spam). |
+| Customer Segmentation | Unsupervised | Groups customers based on similar characteristics. |
+| House Price Prediction | Supervised | Uses historical house prices to predict prices. |
+| Anomaly Detection | Unsupervised | Identifies unusual patterns without labelled examples. |
 
-### 2. Exploratory Data Analysis
-- Checked dataset shape and columns.
-- Checked missing values.
-- Checked duplicate records.
-- Analyzed loan approval distribution.
-- Analyzed applicant income distribution.
-- Analyzed loan amount distribution.
+## 2. Seven Steps of Machine Learning Workflow
 
-### 3. Data Visualization
-Generated the following charts:
-- Loan Status Distribution
-- Applicant Income Distribution
-- Loan Amount Distribution
-- Correlation Heatmap
+1. **Data Collection:** Collect data from different sources.
+2. **Data Cleaning:** Handle missing values, duplicates and incorrect data.
+3. **Exploratory Data Analysis:** Understand patterns and relationships.
+4. **Feature Engineering:** Create and select useful features.
+5. **Data Splitting:** Divide data into training, validation and testing sets.
+6. **Model Training and Evaluation:** Train models and evaluate their performance.
+7. **Deployment and Monitoring:** Use the model for predictions and monitor its performance.
 
-### 4. Conclusion
-EDA helps us understand the dataset, identify missing values, understand feature distributions and prepare the data for Machine Learning models.
+## 3. Conclusion
 
-### 5. Next Step
-Build classification models to predict loan approval/default status.
+Supervised learning uses labelled data, while unsupervised learning finds hidden patterns in unlabelled data. A proper ML workflow helps build reliable prediction models.

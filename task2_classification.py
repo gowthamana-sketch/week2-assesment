@@ -462,3 +462,55 @@ print("Accuracy with incorrect scaling:", wrong_accuracy)
 print("Accuracy with correct scaling:", correct_accuracy)
 
 
+from sklearn.impute import KNNImputer
+from sklearn.preprocessing import StandardScaler
+
+# Select numerical columns
+numeric_data = df.select_dtypes(include=["int64", "float64"])
+
+# Scale numerical data before KNN imputation
+scaler = StandardScaler()
+scaled_data = scaler.fit_transform(numeric_data)
+
+# Apply KNN Imputer
+knn_imputer = KNNImputer(n_neighbors=5)
+
+imputed_data = knn_imputer.fit_transform(scaled_data)
+
+print("\nKNN Imputer Results")
+print("Original Shape:", numeric_data.shape)
+print("After Imputation:", imputed_data.shape)
+
+print("\nMissing Values After Imputation:")
+print(pd.DataFrame(imputed_data).isnull().sum().sum())
+
+
+from sklearn.preprocessing import OrdinalEncoder
+import pandas as pd
+
+# Create sample ordered data
+size_data = pd.DataFrame({
+    "Property_Size": [
+        "Low",
+        "Medium",
+        "High",
+        "Low",
+        "High"
+    ]
+})
+
+# Define the correct order
+size_order = [["Low", "Medium", "High"]]
+
+# Create Ordinal Encoder
+ordinal_encoder = OrdinalEncoder(
+    categories=size_order
+)
+
+# Transform the data
+size_data["Encoded_Size"] = ordinal_encoder.fit_transform(
+    size_data[["Property_Size"]]
+)
+
+print("\nOrdinal Encoding Results:")
+print(size_data)

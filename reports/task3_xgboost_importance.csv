@@ -1,0 +1,18 @@
+Feature,Importance
+numeric__Credit_History,0.5009582
+numeric__CoapplicantIncome,0.099373825
+categorical__Married_No,0.08054834
+categorical__Education_Graduate,0.07340182
+numeric__LoanAmount,0.06857527
+numeric__ApplicantIncome,0.066323645
+numeric__Dependents,0.05249651
+numeric__Loan_Amount_Term,0.029951625
+categorical__Property_Area_Semiurban,0.025886154
+categorical__Gender_Female,0.0024845488
+categorical__Gender_Male,0.0
+categorical__Education_Not Graduate,0.0
+categorical__Married_Yes,0.0
+categorical__Self_Employed_No,0.0
+categorical__Self_Employed_Yes,0.0
+categorical__Property_Area_Rural,0.0
+categorical__Property_Area_Urban,0.0
